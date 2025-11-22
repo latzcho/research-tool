@@ -1,0 +1,5 @@
+{
+  "name": "ScholarGraph AI",
+  "description": "A research genealogy and gap analysis tool. Visualizes the flow of ideas, identifies limitations automatically using AI, and suggests future research directions.",
+  "requestFramePermissions": []
+}
